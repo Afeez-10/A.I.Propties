@@ -146,7 +146,7 @@ header .hamburger{
 }
 
 
-@media screen and (min-width: 450px) and (max-width: 900px){
+@media screen and (min-width: 470px) and (max-width: 900px){
   header .logo{
     font-size: 35px;
     padding: 10px;

@@ -110,7 +110,7 @@ header .hamburger{
 
 
 
-@media (max-width: 400px) {
+@media (max-width: 450px) {
   header .logo{
     font-size: 35px;
     padding: 10px;
